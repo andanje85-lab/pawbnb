@@ -1,0 +1,3 @@
+- [ ] Request location on site entry and use the visitor's location for local currency.
+- [ ] Store each new listing's host-country currency and convert displayed prices consistently.
+- [ ] Verify location/currency behavior and audit remaining unfinished features.
