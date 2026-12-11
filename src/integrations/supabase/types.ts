@@ -605,6 +605,7 @@ export type Database = {
           cancellation_policy: string
           city: string | null
           created_at: string
+          currency: string
           description: string | null
           extra_dog_price: number
           host_id: string
@@ -633,6 +634,7 @@ export type Database = {
           cancellation_policy?: string
           city?: string | null
           created_at?: string
+          currency?: string
           description?: string | null
           extra_dog_price?: number
           host_id: string
@@ -660,6 +662,7 @@ export type Database = {
           cancellation_policy?: string
           city?: string | null
           created_at?: string
+          currency?: string
           description?: string | null
           extra_dog_price?: number
           host_id?: string
